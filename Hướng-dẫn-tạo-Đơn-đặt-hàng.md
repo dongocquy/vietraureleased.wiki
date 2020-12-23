@@ -1,7 +1,7 @@
 1. Chọn module "Đơn đặt hàng" từ Navigation
 2. "Bấm "New" để tạo mới "Đơn đặt hàng".
 3. Chọn "Khách hàng" và "Mã xuất cảng"
-4. Save.
+4. Save hoặc Ctrl + S.
 5. Bấm "Refresh" để tải "Danh sách sản phẩm"
 6. Nếu xuất hiện bảng thông báo, chọn "No/Không" để bỏ qua Save.
 
