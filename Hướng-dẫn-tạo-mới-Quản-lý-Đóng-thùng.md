@@ -8,3 +8,4 @@
 ![Bỏ qua Save](https://github.com/dongocquy/vietraureleased/blob/master/Images/BoQuaSave.png?raw=true)
 
 7. Tiến hành tìm kiếm sản phẩm và nhập số lượng đóng thùng theo PCS hoặc NW.
+8. Khi "Đơn đặt hàng" có cập nhật hãy Refresh để bổ sung Danh sách sản phẩm.
