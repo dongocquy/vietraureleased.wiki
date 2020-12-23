@@ -1,8 +1,8 @@
-1. Bấm nút "New"
-2. Chọn "Khách hàng"
-3. Chọn "Mã xuất cảng"
-4. Save
-5. Refresh
+1. Chọn module "Quản lý Đóng thùng" từ Navigation
+2. Click "New" để tạo mới "Quản lý Đóng thùng".
+3. Chọn "Khách hàng" và "Mã xuất cảng"
+4. Click Save.
+5. Click "Refresh" để tải "Danh sách sản phẩm"
 6. Nếu xuất hiện bảng thông báo, chọn "No/Không" để bỏ qua Save.
 
 ![Bỏ qua Save](https://github.com/dongocquy/vietraureleased/blob/master/Images/BoQuaSave.png?raw=true)
