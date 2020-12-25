@@ -8,3 +8,7 @@
 ![Bỏ qua Save](https://github.com/dongocquy/vietraureleased/blob/master/Images/BoQuaSave.png?raw=true)
 
 7. Tiến hành tìm kiếm sản phẩm và nhập số lượng đặt hàng theo PCS hoặc NW.
+
+***
+Lưu ý:
+- Sản phẩm không đóng gói (packing) có kiểu packing là weight, thì chỉ nhập N.W, không nhập PCS.
