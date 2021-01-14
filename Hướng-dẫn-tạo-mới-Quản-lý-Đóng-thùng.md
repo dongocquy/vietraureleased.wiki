@@ -9,3 +9,5 @@
 
 7. Tiến hành tìm kiếm sản phẩm và nhập số lượng đóng thùng theo PCS hoặc NW.
 8. Khi "Đơn đặt hàng" có cập nhật hãy Refresh để bổ sung Danh sách sản phẩm.
+Lưu ý cảnh báo không đồng bộ khách hàng giữa Thùng và Danh sách sản phẩm
+![Cảnh báo không đồng bộ Thông tin Khách hàng.](https://github.com/dongocquy/vietraureleased/blob/master/Images/canhBaoSaiKhachHang.png?raw=true)
