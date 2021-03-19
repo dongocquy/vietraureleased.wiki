@@ -11,7 +11,6 @@
 4. Click Save.
 
 ***
-
-**_Lưu ý:_**
+# Lưu ý:
 * Để Invoice có Bảng giá, tới module Danh sách Xuất cảng, chọn Mã xuất cảng tương ứng và chọn Bảng giá.
 * Danh sách sản phẩm trên Invoice chỉ được cập nhật sau khi đã hoàn thành "Đóng thùng".
