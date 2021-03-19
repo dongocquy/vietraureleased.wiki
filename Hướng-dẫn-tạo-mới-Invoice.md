@@ -1,9 +1,10 @@
 # Các bước tạo Invoice VietRau - VR
-1. Invoice chưa `Hoàn thành` mới có thể thực hiện.
-2. Click vào `Đồng bộ tất cả`
-3. Click vào `Print` chọn `Invoice VietRau - VR`
-4. Export Invoice.
-5. Tick vào `Hoàn thành` sau đó  `Save`
+1. Vào module `Quy cách sản phẩm` tick vào các Sản phẩm thuộc về VR-Trading.
+2. Invoice chưa `Hoàn thành` mới có thể thực hiện.
+3. Click vào `Đồng bộ tất cả`
+4. Click vào `Print` chọn `Invoice VietRau - VR`
+5. Export Invoice.
+6. Tick vào `Hoàn thành` sau đó  `Save`
 # Các bước tạo Invoice
 1. Chọn module "Invoice" từ Navigation
 2. Click "New" để tạo mới "Invoice".
